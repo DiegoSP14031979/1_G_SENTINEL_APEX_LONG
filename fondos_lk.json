@@ -1,21 +1,21 @@
 {
-    "updated": "2026-12-11 01:09:30",
-    "patrimonio_total": 27743.41,
+    "updated": "2026-12-12 01:11:48",
+    "patrimonio_total": 27983.41,
     "fondos": {
         "japon": {
             "nombre": "LK Bolsa Japón FI",
             "isin": "ES0115396030",
-            "valor": 14083.57,
+            "valor": 14203.57,
             "vl": 16.273146,
-            "participaciones": 865.448521,
+            "participaciones": 872.822633,
             "ytd_pct": 18.86
         },
         "universal": {
             "nombre": "LK Bolsa Universal FI",
             "isin": "ES0164734032",
-            "valor": 13659.84,
+            "valor": 13779.84,
             "vl": 14.548783,
-            "participaciones": 938.899145,
+            "participaciones": 947.147258,
             "ytd_pct": 11.44
         }
     }
